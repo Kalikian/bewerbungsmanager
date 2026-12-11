@@ -107,6 +107,7 @@ export default function AddNoteDialog({
         </DialogHeader>
         <Textarea
           rows={6}
+          className="field-sizing-fixed max-h-[50dvh] overflow-y-auto resize-none"
           placeholder="Write your note…"
           value={text}
           onChange={(e) => setText(e.target.value)}

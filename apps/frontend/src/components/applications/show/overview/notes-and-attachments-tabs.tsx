@@ -126,7 +126,10 @@ export default function NotesAndAttachmentsTabs({
                   </div>
 
                   {/* Note content */}
-                  <div className="text-sm leading-relaxed whitespace-pre-wrap">{n.text}</div>
+                  {/* Note content */}
+                  <div className="max-h-60 overflow-y-auto text-sm leading-relaxed whitespace-pre-wrap">
+                    {n.text}
+                  </div>
                 </CardContent>
               </Card>
             ))}

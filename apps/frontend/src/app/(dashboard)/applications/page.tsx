@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect } from "react";
+import { Suspense, useEffect } from "react";
 import { useRouter } from "next/navigation";
 import { getToken } from "@/lib/http";
 import PageHeader from "@/components/layout/page-header";
@@ -31,7 +31,9 @@ export default function ApplicationsPage() {
       </div>
 
       <div className="mt-6">
-        <ApplicationsTable />
+        <Suspense fallback={<p>Loading applications...</p>}>
+          <ApplicationsTable />
+        </Suspense>
       </div>
     </main>
   );

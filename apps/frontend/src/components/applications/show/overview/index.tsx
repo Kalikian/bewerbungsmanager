@@ -85,7 +85,7 @@ export default function ApplicationSlimOverview({ id }: { id: number }) {
       <SlimHeader
         title={title}
         company={company}
-        status={status as string}
+        status={status}
         onEditAction={() => router.push(`/applications/${id}/edit`)}
         onAddNoteAction={() => setNoteOpen(true)}
         onAddAttachmentAction={() => setAttOpen(true)}
